@@ -20,5 +20,5 @@ ola_mundo = ola_mundo + 4
 if ola_mundo > 0:
     print("Ola, Mundo! Me livrei da maldição do Ola Mundo!")
 
-    viking_song = "Ola, Mundo! \n" * ola_mundo
-    print(viking_song)
+viking_song = "Ola, Mundo! \n" * ola_mundo
+print(viking_song)
